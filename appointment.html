@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book Appointment - MediNova Medical Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#22C55E",
+                        "secondary": "#3b82f6",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#122017",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
+
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200/50 dark:border-slate-800/50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<a href="index.html" class="flex items-center gap-2 group">
+<div class="flex items-center justify-center size-10 bg-primary rounded-lg text-white group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+</div>
+<span class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">MediNova</span>
+</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="index.html">Home</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="about.html">About</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="services.html">Services</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="doctors.html">Doctors</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<a href="appointment.html" class="hidden lg:flex items-center bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-full font-bold text-sm transition-all shadow-lg shadow-primary/20">
+                        Book Appointment
+                    </a>
+<button class="md:hidden text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-[300px] w-full overflow-hidden bg-slate-900">
+<div class="absolute inset-0 opacity-40">
+<img class="h-full w-full object-cover" data-alt="Modern bright hospital hallway with medical staff" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1jhPSgjTBNrQkVSHHnSU4nyDVOS9Kcr7tTSpLiz4wpD_MJHkn4Mk3u1EfXijCXFOkhh5gYSSt6_Wqpfrhr9BxdcdJ0K-r3gowmi9nqJ4E9uaOT072jdBdQPF0BqUOqPm3Zbgsh4YujNPNIM7x7EGk6Pl63KyD7gEeAF5AeiKDvm_liKG76N7X4rL8Ilh9dv9ZHpOM3cdLmmJdITko8Rg-ecMkyjBsgQYqTB42UBPaZJWCU1Usakebsx7w-WDuRzBBDl88sd9BU7u1"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent"></div>
+<div class="relative mx-auto flex h-full max-w-7xl flex-col items-center justify-center px-6 text-center">
+<h1 class="text-4xl font-black text-white md:text-5xl lg:text-6xl">Book Your Appointment Online</h1>
+<p class="mt-4 max-w-2xl text-lg text-slate-200">Experience world-class healthcare with MediNova. Schedule your visit with our expert specialists in just a few clicks.</p>
+</div>
+</section>
+<main class="mx-auto w-full max-w-7xl grow px-6 py-12">
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+<!-- Booking Form Column -->
+<div class="lg:col-span-2 space-y-10">
+<!-- Section 1: Personal Details -->
+<div class="rounded-xl border border-primary/10 bg-white p-8 shadow-sm dark:bg-slate-900/50">
+<div class="mb-6 flex items-center gap-3">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-primary font-bold">1</span>
+<h2 class="text-xl font-bold">Personal Details</h2>
+</div>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+<div class="col-span-full">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Full Name</label>
+<input class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Phone Number</label>
+<input class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="(555) 000-0000" type="tel"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Email Address</label>
+<input class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+</div>
+<!-- Section 2: Appointment Details -->
+<div class="rounded-xl border border-primary/10 bg-white p-8 shadow-sm dark:bg-slate-900/50">
+<div class="mb-6 flex items-center gap-3">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-secondary/10 text-secondary font-bold">2</span>
+<h2 class="text-xl font-bold">Appointment Details</h2>
+</div>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+<div class="md:col-span-1">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Department</label>
+<select class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800">
+<option>Select Department</option>
+<option>Cardiology</option>
+<option>Neurology</option>
+<option>Pediatrics</option>
+<option>Orthopedics</option>
+<option>General Medicine</option>
+</select>
+</div>
+<div class="md:col-span-1">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Preferred Doctor</label>
+<div class="relative">
+<input class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 pl-10 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="Search doctor name..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-3.5 text-slate-400">search</span>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Appointment Date</label>
+<input class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" type="date"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Preferred Time Slot</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="rounded-lg border border-primary/20 bg-primary/5 py-2 text-xs font-medium text-primary hover:bg-primary hover:text-white transition-colors">09:00 AM</button>
+<button class="rounded-lg border border-slate-200 py-2 text-xs font-medium text-slate-600 hover:border-primary dark:border-slate-700 dark:text-slate-400">10:30 AM</button>
+<button class="rounded-lg border border-slate-200 py-2 text-xs font-medium text-slate-600 hover:border-primary dark:border-slate-700 dark:text-slate-400">01:00 PM</button>
+<button class="rounded-lg border border-slate-200 py-2 text-xs font-medium text-slate-600 hover:border-primary dark:border-slate-700 dark:text-slate-400">02:30 PM</button>
+<button class="rounded-lg border border-slate-200 py-2 text-xs font-medium text-slate-600 hover:border-primary dark:border-slate-700 dark:text-slate-400">04:00 PM</button>
+<button class="rounded-lg border border-slate-200 py-2 text-xs font-medium text-slate-600 hover:border-primary dark:border-slate-700 dark:text-slate-400">05:30 PM</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Additional Notes -->
+<div class="rounded-xl border border-primary/10 bg-white p-8 shadow-sm dark:bg-slate-900/50">
+<div class="mb-6 flex items-center gap-3">
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-primary font-bold">3</span>
+<h2 class="text-xl font-bold">Additional Notes</h2>
+</div>
+<div>
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Reason for Visit</label>
+<textarea class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800" placeholder="Briefly describe your symptoms or reason for the appointment..." rows="4"></textarea>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="flex items-center gap-2 rounded-lg bg-primary px-8 py-3 font-bold text-white shadow-lg shadow-primary/20 transition-transform active:scale-95">
+                                Confirm Appointment
+                                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Preparing for Your Visit Section -->
+<div class="rounded-xl bg-secondary/5 border border-secondary/20 p-8">
+<h3 class="flex items-center gap-2 text-lg font-bold text-secondary mb-4">
+<span class="material-symbols-outlined">info</span>
+                            Preparing for Your Visit
+                        </h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5">schedule</span>
+<p class="text-sm text-slate-600 dark:text-slate-400">Arrive at least <span class="font-bold text-slate-900 dark:text-white">15 minutes early</span> for registration.</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5">badge</span>
+<p class="text-sm text-slate-600 dark:text-slate-400">Bring your <span class="font-bold text-slate-900 dark:text-white">ID and Insurance Card</span> for verification.</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5">prescriptions</span>
+<p class="text-sm text-slate-600 dark:text-slate-400">Have a <span class="font-bold text-slate-900 dark:text-white">list of current medications</span> ready for your doctor.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Sidebar Column -->
+<div class="lg:col-span-1">
+<div class="sticky top-28 space-y-6">
+<div class="rounded-xl border border-primary/20 bg-white p-6 shadow-xl dark:bg-slate-900">
+<h3 class="mb-4 text-lg font-bold text-slate-900 dark:text-white">Your Appointment Summary</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800">
+<span class="text-sm text-slate-500">Patient</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">John Doe</span>
+</div>
+<div class="flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800">
+<span class="text-sm text-slate-500">Department</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">Cardiology</span>
+</div>
+<div class="flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800">
+<span class="text-sm text-slate-500">Doctor</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">Dr. Sarah Smith</span>
+</div>
+<div class="flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800">
+<span class="text-sm text-slate-500">Date</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">October 24, 2023</span>
+</div>
+<div class="flex items-center justify-between pb-1">
+<span class="text-sm text-slate-500">Time</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">09:00 AM</span>
+</div>
+</div>
+<div class="mt-6 rounded-lg bg-slate-50 p-4 dark:bg-slate-800">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Est. Consultation Fee</p>
+<p class="text-lg font-bold text-slate-900 dark:text-white">$85.00</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Help Widget -->
+<div class="rounded-xl bg-gradient-to-br from-primary/80 to-primary p-6 text-white shadow-lg">
+<h4 class="mb-2 font-bold">Need Help?</h4>
+<p class="mb-4 text-sm text-white/80">If you're having trouble booking your appointment, please call our support line.</p>
+<a class="flex items-center justify-center gap-2 rounded-lg bg-white/20 py-2 font-semibold hover:bg-white/30 transition-colors" href="tel:+15551234567">
+<span class="material-symbols-outlined text-sm">call</span>
+                                (555) 123-4567
+                            </a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-300 py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<!-- Brand -->
+<div class="space-y-6">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center size-10 bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+</div>
+<span class="text-2xl font-extrabold tracking-tight text-white">MediNova</span>
+</div>
+<p class="text-sm leading-relaxed text-slate-400">
+                        Dedicated to providing the highest quality healthcare with compassion and innovation. Your wellness is our lifelong mission.
+                    </p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.981 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path></svg>
+</a>
+</div>
+</div>
+<!-- Links -->
+<div class="space-y-6">
+<h4 class="text-white font-bold text-lg">Quick Links</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="services.html">Our Services</a></li>
+<li><a class="hover:text-primary transition-colors" href="doctors.html">Expert Doctors</a></li>
+<li><a class="hover:text-primary transition-colors" href="appointment.html">Patient Portal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<!-- Services -->
+<div class="space-y-6">
+<h4 class="text-white font-bold text-lg">Services</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="services.html">Cardiology</a></li>
+<li><a class="hover:text-primary transition-colors" href="services.html">Pediatrics</a></li>
+<li><a class="hover:text-primary transition-colors" href="services.html">Neurology</a></li>
+<li><a class="hover:text-primary transition-colors" href="services.html">Orthopedics</a></li>
+<li><a class="hover:text-primary transition-colors" href="services.html">Dental Care</a></li>
+</ul>
+</div>
+<!-- Contact -->
+<div class="space-y-6">
+<h4 class="text-white font-bold text-lg">Contact Us</h4>
+<ul class="space-y-4 text-sm">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<span>123 Medical Blvd, Health City, NY 10001</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">call</span>
+<span>+1 (555) 000-1234</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">mail</span>
+<span>contact@medinova.com</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">schedule</span>
+<span>Mon - Fri: 8:00 AM - 8:00 PM</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+<p>© 2024 MediNova Medical Center. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script src="js/script.js"></script>
+</body></html>

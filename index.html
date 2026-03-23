@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MediNova Medical Center | Your Health, Our Priority</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#22C55E",
+                        "background-light": "#EBF5FF",
+                        "background-dark": "#0f172a",
+                        "brand-blue": "#EBF5FF",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200/50 dark:border-slate-800/50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<a href="index.html" class="flex items-center gap-2 group">
+<div class="flex items-center justify-center size-10 bg-primary rounded-lg text-white group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+</div>
+<span class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">MediNova</span>
+</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-primary font-semibold text-sm" href="index.html">Home</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="about.html">About</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="services.html">Services</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="doctors.html">Doctors</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<a href="appointment.html" class="hidden lg:flex items-center bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-full font-bold text-sm transition-all shadow-lg shadow-primary/20">
+                        Book Appointment
+                    </a>
+<button class="md:hidden text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-16 pb-24 lg:pt-24 lg:pb-32">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="lg:grid lg:grid-cols-12 lg:gap-12 items-center">
+<div class="lg:col-span-6 text-left space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                            Now Accepting New Patients
+                        </div>
+<h1 class="text-5xl lg:text-7xl font-black text-slate-900 dark:text-white leading-[1.1] tracking-tight">
+                            Your Health, <br/><span class="text-primary">Our Priority</span>
+</h1>
+<p class="text-lg lg:text-xl text-slate-600 dark:text-slate-400 max-w-lg leading-relaxed">
+                            Expert care for you and your family. Experience world-class medical services with a personal touch at MediNova.
+                        </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-xl shadow-primary/25 flex items-center gap-2">
+                                Book Appointment
+                                <span class="material-symbols-outlined">calendar_today</span>
+</button>
+<button class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-900 dark:text-white px-8 py-4 rounded-xl font-bold text-lg transition-all">
+                                Learn More
+                            </button>
+</div>
+<div class="flex items-center gap-6 pt-4">
+<div class="flex -space-x-3">
+<img alt="Doctor 1" class="size-12 rounded-full border-4 border-white dark:border-slate-900 object-cover" data-alt="Portrait of a professional smiling female doctor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP0dab0YZiuO6VeMWhiKIVvJvLVRUItdWo4Lv-eCPAZf3U0QzYShfHCCmevnG_4VIYFEGKiAJnBg2gATBRu91BWbaG6kvU_HRmuylaYfrrJBx8WQpxpvBRvvHUEg8GagI2ambtvtL0jfvpvehT0G7eSTSf1YBUurn5gyC82MVHVxOf4dg0QRYjblYZxY3pZ7HLoL3uKcaUGm2TIe1jDkP8BEyaA4z-MIcihpMrxFwKPH0l2uQE9LpszdV-uybWIfkVueN3dK3hRdbM"/>
+<img alt="Doctor 2" class="size-12 rounded-full border-4 border-white dark:border-slate-900 object-cover" data-alt="Portrait of a confident male medical specialist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCix52HStBPcmxODaCrt-Rx38yzh4pv1rc986i7JZSIk5UQr1SAxCiVSz3xXRLEFKGyTmqTMSZjTLrCUeX2DzyiXjwVsefFkdIIUNEFi5GfSxfCwsocGGi0mbNY0Qnug_TyXgWb97S8aRININETZ20rUvhiJAJrSl0xZO8ic_qrfup7W73aOxRCVJ2bXLFeZi0LJb6G2KgA8ZLDzcX1X9bv0-1mWN_K6mz-q0xP77TSA_stxzPDH6yv7c9f11vug33jon1IHI-3BL_r"/>
+<img alt="Doctor 3" class="size-12 rounded-full border-4 border-white dark:border-slate-900 object-cover" data-alt="Portrait of a friendly young female doctor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRkt-G6j5NQmoevN481zZOmPmbb_IXTC1xyRjFXwwZtbIgo0rTvrfqlksVs2b7ANNRj-r9hvvAeSiNiaN4EfXQUXPNhrSexBYea6BKnUrkOQRHNtCGxkwkuOUAaDcvC4GMcvhTksb4wliwp1k7aS9RR1eVwZu_k4pUG5j9XythOOJBBmujlf_33jDGWMtcutTKMfJouHx-EOjMrIMPxzyuUWA2H8jWjRSs47LTz9nBJt3KWmRuclORA3k-ILXd_c-NIaHJBZbTEpS2"/>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">50+ Specialists</p>
+<p class="text-xs text-slate-500">Ready to help you 24/7</p>
+</div>
+</div>
+</div>
+<div class="hidden lg:block lg:col-span-6 relative">
+<div class="absolute -top-10 -right-10 size-64 bg-primary/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 size-64 bg-blue-400/20 rounded-full blur-3xl"></div>
+<div class="relative rounded-3xl overflow-hidden shadow-2xl">
+<img alt="Medical Center" class="w-full h-auto" data-alt="Modern high-tech medical laboratory and clinic interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRNZQonPi8GaZTOnbX7MvEMaif9WF_NXBn9ixNLRRErzsoi9oSdCROq7XMTT4aGXJ9odGZc5qoAwj6OAqs96gJGMDCfg6kRFXPCDNHzMgPJ-4hJKnMhuSZw09On66iHaT_4M8xMizoCCDeojVkilZW3FBPQyv0M6blS1-iRncHbWn3EcFB9spEFXsMPwWjKgsJLWrx_YThw3m4wdbg42tJC6tdkGpxsYvjYyyHfMWddhaXryrqlV6vE4k40gOa_HpOpwNn0WLobmk0"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 bg-white dark:bg-slate-900/50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+<h2 class="text-primary font-bold tracking-widest uppercase text-sm">Our Expertise</h2>
+<h3 class="text-4xl font-black text-slate-900 dark:text-white">Our Specialized Services</h3>
+<p class="text-slate-600 dark:text-slate-400">We offer a wide range of medical services designed to meet the unique needs of our patients with cutting-edge technology.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Service Card 1 -->
+<div class="group p-8 rounded-2xl bg-background-light dark:bg-slate-800 border border-transparent hover:border-primary/20 hover:shadow-xl transition-all duration-300">
+<div class="size-14 rounded-xl bg-white dark:bg-slate-700 flex items-center justify-center text-primary mb-6 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">stethoscope</span>
+</div>
+<h4 class="text-xl font-bold text-slate-900 dark:text-white mb-3">General Practice</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Comprehensive primary care for all ages, focusing on prevention and wellness.</p>
+</div>
+<!-- Service Card 2 -->
+<div class="group p-8 rounded-2xl bg-background-light dark:bg-slate-800 border border-transparent hover:border-primary/20 hover:shadow-xl transition-all duration-300">
+<div class="size-14 rounded-xl bg-white dark:bg-slate-700 flex items-center justify-center text-red-500 mb-6 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</div>
+<h4 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Cardiology</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Advanced heart health diagnostics and treatments by top cardiologists.</p>
+</div>
+<!-- Service Card 3 -->
+<div class="group p-8 rounded-2xl bg-background-light dark:bg-slate-800 border border-transparent hover:border-primary/20 hover:shadow-xl transition-all duration-300">
+<div class="size-14 rounded-xl bg-white dark:bg-slate-700 flex items-center justify-center text-blue-500 mb-6 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">child_care</span>
+</div>
+<h4 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Pediatrics</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Specialized care for infants, children, and adolescents in a friendly environment.</p>
+</div>
+<!-- Service Card 4 -->
+<div class="group p-8 rounded-2xl bg-background-light dark:bg-slate-800 border border-transparent hover:border-primary/20 hover:shadow-xl transition-all duration-300">
+<div class="size-14 rounded-xl bg-white dark:bg-slate-700 flex items-center justify-center text-purple-500 mb-6 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">biotech</span>
+</div>
+<h4 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Diagnostics</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Precise medical testing and imaging services with rapid result delivery.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Doctors Section -->
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="space-y-4 max-w-xl">
+<h2 class="text-primary font-bold tracking-widest uppercase text-sm">Medical Team</h2>
+<h3 class="text-4xl font-black text-slate-900 dark:text-white">Meet Our Expert Doctors</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">Our team of highly qualified medical professionals is dedicated to providing you with the best healthcare experience possible.</p>
+</div>
+<button class="bg-primary/10 hover:bg-primary/20 text-primary font-bold px-6 py-3 rounded-xl transition-all">View All Doctors</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Doctor Card 1 -->
+<div class="group overflow-hidden rounded-3xl bg-white dark:bg-slate-800 shadow-lg hover:shadow-2xl transition-all">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img alt="Dr. Sarah Johnson" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Portrait of Dr. Sarah Johnson, a professional female cardiologist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnBxz47mK3tSjJpfp0egeTnFuNP1C7oBkSIZp1fIuy5l6TjHzjpXWStIPVOwy_HM5UTxAG37E4aZV_hRfa9p2zjmL7RbkZRvFpXW950ulfvJIKS5dGDQD4fOkGotsTYFTQ3KcfJxwhQ0NsII_rH63O-F-XGbSP13co9gxMBqLr4Kg1zpQ2wcsgon_qe54y70I5cxFvultzmERnEf-km3vY_mQnGrimRlNw7fgFcaKJc-tiBTM-DKA2UfG1YCpBHf6AApjqPbanBVr4"/>
+<div class="absolute bottom-4 left-4 right-4 p-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur-md rounded-2xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+<h4 class="text-lg font-bold text-slate-900 dark:text-white">Dr. Sarah Johnson</h4>
+<p class="text-primary text-sm font-semibold">Senior Cardiologist</p>
+</div>
+</div>
+</div>
+<!-- Doctor Card 2 -->
+<div class="group overflow-hidden rounded-3xl bg-white dark:bg-slate-800 shadow-lg hover:shadow-2xl transition-all">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img alt="Dr. Michael Chen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Portrait of Dr. Michael Chen, a professional male pediatrician" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrsmyGTJ3OR7Qj9ZJDwjz97jhRhZQhDdz56jgVjuRxs4x_4uI3uDFH1a0bXYAeF0ZNyemfDbN7VfBJSDK5MJEyKUkEW332xZv8bSKog2Eu2mJvN-pUckOMENRSbI7wUJxs4EHBya_OzoVn9ip9hbXF6fEXXWk3NEleeHkp_yq-Je-Z95M9N6vQt5U2nqUmeKaudDyr3c8lerrQyS9WgFOtMEmNquKgcCLBBcihVoaOb_FF-Y00Jmt7yDdmMjuXWL-bpUIoqiZ8R4P1"/>
+<div class="absolute bottom-4 left-4 right-4 p-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur-md rounded-2xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+<h4 class="text-lg font-bold text-slate-900 dark:text-white">Dr. Michael Chen</h4>
+<p class="text-primary text-sm font-semibold">Pediatric Specialist</p>
+</div>
+</div>
+</div>
+<!-- Doctor Card 3 -->
+<div class="group overflow-hidden rounded-3xl bg-white dark:bg-slate-800 shadow-lg hover:shadow-2xl transition-all">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img alt="Dr. Elena Rodriguez" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Portrait of Dr. Elena Rodriguez, a professional female general practitioner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA53WRwgGg8qOosk82LfaDzGuTi7iPa8YEepWNFumMxsJGLxzJTIpqh4l5oOCz3qtJMNOJEHYEMry3IImHe_WjdRRTGzN7rBl4Atn8N1gQxHRUBrXCgXYm-sGJg3Ok6KtNF-0sMhYVWIIv1Rs973rultb0YFHAZJnxhiVCVKk6hzfIw9opwgJIb_lOmcgTarm3IpMfX_Rg6uTkzGuBmtQoQwSfLvBdc_jTyE_8RTtYdiLQa9AKLlbautrROdh54ig9zl3c9SAjlp8P7"/>
+<div class="absolute bottom-4 left-4 right-4 p-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur-md rounded-2xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
+<h4 class="text-lg font-bold text-slate-900 dark:text-white">Dr. Elena Rodriguez</h4>
+<p class="text-primary text-sm font-semibold">General Practitioner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Appointment Form & Testimonials -->
+<section class="py-24 bg-primary/5 dark:bg-slate-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<!-- Form side -->
+<div class="bg-white dark:bg-slate-800 p-10 rounded-[2rem] shadow-xl border border-slate-100 dark:border-slate-700">
+<h3 class="text-3xl font-black text-slate-900 dark:text-white mb-8">Quick Appointment</h3>
+<form action="#" class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Full Name</label>
+<input class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Email Address</label>
+<input class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Preferred Date</label>
+<input class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" type="date"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Department</label>
+<select class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all">
+<option>General Practice</option>
+<option>Cardiology</option>
+<option>Pediatrics</option>
+<option>Diagnostics</option>
+</select>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl transition-all shadow-lg shadow-primary/25 mt-4" type="submit">
+                                Confirm Appointment
+                            </button>
+</form>
+</div>
+<!-- Testimonials side -->
+<div class="space-y-12">
+<div class="space-y-4">
+<h2 class="text-primary font-bold tracking-widest uppercase text-sm">Patient Reviews</h2>
+<h3 class="text-4xl font-black text-slate-900 dark:text-white">What Our Patients Say</h3>
+</div>
+<div class="space-y-8">
+<!-- Testimonial 1 -->
+<div class="bg-white/50 dark:bg-slate-800/50 p-8 rounded-2xl border-l-4 border-primary italic text-slate-700 dark:text-slate-300 relative shadow-sm">
+<span class="material-symbols-outlined absolute top-4 right-4 text-primary opacity-20 text-6xl">format_quote</span>
+<p class="mb-6 relative z-10">"The care I received at MediNova was exceptional. Dr. Johnson and her team were incredibly attentive and professional. I felt safe and well-informed throughout my entire treatment."</p>
+<div class="flex items-center gap-4 not-italic">
+<div class="size-12 rounded-full bg-slate-200 bg-cover bg-center" data-alt="Portrait of a satisfied female patient" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDdwrR-dgsnQYfTRUX7Oa_BzA9eEORPp9DixeHcuj3ElwbvX15a7tEQzqWL8e_TRwinHZivcj_Qq1EMYJO1iNvpbufA5RFuPj1TGC1Vp2z-YUZfb73xwJwbncKlCHJIgyv2IR71bInYXAJm5LL3d2YG6TlpeTPPBmtuhYW9RV0o5decwyuHGADWBfUTzJ03FcLcSXDCd1hT32Xbm-mPsmIeQv1s1fvo_qmgGlewnnhQUBoFrkeL3R5fMI5xczCVRJtn6vwzR0373vhH')"></div>
+<div>
+<h5 class="font-bold text-slate-900 dark:text-white">Emily Walters</h5>
+<p class="text-xs text-slate-500">Patient since 2021</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white/50 dark:bg-slate-800/50 p-8 rounded-2xl border-l-4 border-primary italic text-slate-700 dark:text-slate-300 relative shadow-sm">
+<span class="material-symbols-outlined absolute top-4 right-4 text-primary opacity-20 text-6xl">format_quote</span>
+<p class="mb-6 relative z-10">"I brought my son for a pediatric checkup, and the environment was so welcoming. Dr. Chen is amazing with kids! Highly recommend MediNova for any family medical needs."</p>
+<div class="flex items-center gap-4 not-italic">
+<div class="size-12 rounded-full bg-slate-200 bg-cover bg-center" data-alt="Portrait of a satisfied male patient and father" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCeUwt6K32w3KnW0L34iFxtPQZ99houZtX7ye8yCYIngtR9wNx9qMfIm6yBsXaHW06J9ilxPVO_qQuu1YYs19bF1bhCeYThULPGEedUntA-R3GarHU8kNvgF6hziHI_C7Malp_mOj0ru_hgQOFq617QOdhl9Vp_UgpuMdLuIfd8bXxm0Ww3HA6s82cUbF3B7brhuIZ2-kTyjXMb4M7IwSuwOtR8TO-xjYKP22jk7K8OvXB8qgnmjRIceDLKtKhx63jFxprMULQgw-nt')"></div>
+<div>
+<h5 class="font-bold text-slate-900 dark:text-white">Marcus Davies</h5>
+<p class="text-xs text-slate-500">Parent</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-300 py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<!-- Brand -->
+<div class="space-y-6">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center size-10 bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+</div>
+<span class="text-2xl font-extrabold tracking-tight text-white">MediNova</span>
+</div>
+<p class="text-sm leading-relaxed text-slate-400">
+                        Dedicated to providing the highest quality healthcare with compassion and innovation. Your wellness is our lifelong mission.
+                    </p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.981 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path></svg>
+</a>
+</div>
+</div>
+<!-- Links -->
+    <div class="space-y-6">
+    <h4 class="text-white font-bold text-lg">Quick Links</h4>
+    <ul class="space-y-4 text-sm">
+    <li><a class="hover:text-primary transition-colors" href="about.html">About Us</a></li>
+    <li><a class="hover:text-primary transition-colors" href="services.html">Our Services</a></li>
+    <li><a class="hover:text-primary transition-colors" href="doctors.html">Expert Doctors</a></li>
+    <li><a class="hover:text-primary transition-colors" href="appointment.html">Patient Portal</a></li>
+    <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+    </ul>
+    </div>
+<!-- Services -->
+<div class="space-y-6">
+<h4 class="text-white font-bold text-lg">Services</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Cardiology</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Pediatrics</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Neurology</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Orthopedics</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Dental Care</a></li>
+</ul>
+</div>
+<!-- Contact -->
+<div class="space-y-6">
+<h4 class="text-white font-bold text-lg">Contact Us</h4>
+<ul class="space-y-4 text-sm">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<span>123 Medical Blvd, Health City, NY 10001</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">call</span>
+<span>+1 (555) 000-1234</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">mail</span>
+<span>contact@medinova.com</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl">schedule</span>
+<span>Mon - Fri: 8:00 AM - 8:00 PM</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+<p>© 2024 MediNova Medical Center. All rights reserved.</p>
+</div>
+</div>
+<script src="js/script.js"></script>
+</body></html>
